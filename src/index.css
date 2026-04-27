@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap');
+
+@theme {
+  --font-serif: "Noto Serif SC", serif;
+}
+
+body {
+  background-color: #F5F2ED;
+  color: #3A1E1A;
+}
+
+.rice-paper {
+  position: relative;
+}
+
+.rice-paper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: url('https://www.transparenttextures.com/patterns/rice-paper-2.png');
+  opacity: 0.15;
+  mix-blend-mode: multiply;
+  z-index: 50;
+}
